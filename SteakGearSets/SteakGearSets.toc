@@ -1,0 +1,4 @@
+## Interface: 30300
+## Title: Steak Gear Sets
+## Notes: Quick change between gear sets.
+Core.lua
